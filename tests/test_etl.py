@@ -1,3 +1,7 @@
+# Input data: sample_data()
+# Test cases: test_extraction(), test_transformation(), test_missing_measurements(), test_invalid_measurements(),
+# test_loading(), test_complete_pipeline()
+# Expected output: "assert" values
 
 import pandas as pd
 
